@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zahnarztpraxis Dr. Sven Kahlke Bielefeld</title>
+    <meta name="description" content="Zahnarztpraxis Dr. Sven Kahlke – Ihre erfahrene Zahnarztpraxis in Bielefeld. Wir bieten Ihnen moderne Zahnmedizin in angenehmer Atmosphäre.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="index.html">
+    <meta property="og:title" content="Zahnarztpraxis Dr. Sven Kahlke Bielefeld">
+    <meta property="og:description" content="Zahnarztpraxis Dr. Sven Kahlke – Ihre erfahrene Zahnarztpraxis in Bielefeld. Wir bieten Ihnen moderne Zahnmedizin in angenehmer Atmosphäre.">
+    <meta property="og:url" content="http://localhost:8000">
+    <meta property="og:type" content="website">
+    <meta name="apple-mobile-web-app-title" content="Dr. Kahlke Zahnarzt">
+    <meta name="theme-color" content="#23408E">
+
+    <!-- Tailwind CSS with dental color config -->
+    <script src="assets/vendor/tailwind.min.js"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'dental-red':   '#CC0033',
+                    'dental-blue':  '#23408E',
+                    'dental-blue2': '#385399',
+                    'dental-gray':  '#CCCCCC',
+                },
+                fontFamily: {
+                    sans: ['Raleway', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                },
+                container: {
+                    center: true,
+                    padding: { DEFAULT: '1rem', sm: '1.5rem', lg: '2rem' },
+                },
+            }
+        }
+    }
+    </script>
+
+    <!-- Alpine.js for interactive components -->
+    <script defer src="assets/vendor/alpine.min.js"></script>
+
+    <!-- Font Awesome 6 for icons -->
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+    <!-- GLightbox for gallery lightbox -->
+    <link rel="stylesheet" href="assets/vendor/glightbox.min.css">
+    <script src="assets/vendor/glightbox.min.js" defer></script>
+
+    <!-- Custom CSS (Raleway font + minimal overrides) -->
+    <link href="assets/css/custom.css" rel="stylesheet"></head>
+<body class="font-sans text-gray-700 bg-white">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center overflow-hidden" id="top">
+  
+  <!-- Background Image -->
+  <div class="absolute inset-0 z-0">
+    <img src="assets/img/Bilder%20drkahlke/Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1.jpg"
+         alt="Zahnarztpraxis Behandlungsraum"
+         class="w-full h-full object-cover"
+         style="filter: brightness(0.72) saturate(0.85);">
+    <!-- Blue gradient overlay: links hell/transparent, rechts dunkelblau -->
+    <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(255,255,255,0.18) 0%, rgba(35,64,142,0.55) 55%, rgba(35,64,142,0.82) 100%);"></div>
+    <!-- Fade to white at bottom -->
+    <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 60%, white 100%);"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="container mx-auto px-4 relative z-10 pt-32 pb-24">
+    <div class="max-w-2xl">
+
+      <!-- Logo + Name nebeneinander -->
+      <div class="flex items-center gap-5 mb-10"
+           style="filter: drop-shadow(0 4px 16px rgba(0,0,0,0.35));">
+        <img src="assets/img/Bilder%20drkahlke/logo_k.png"
+             alt="Logo Zahnarztpraxis Dr. Sven Kahlke"
+             class="h-24 md:h-32 w-auto flex-shrink-0">
+        <!-- Divider -->
+        <div class="w-px self-stretch bg-white/40"></div>
+        <div class="text-center">
+          <p class="text-white font-semibold text-2xl md:text-3xl leading-snug tracking-wide">Dr. Sven</p>
+          <p class="text-white font-black text-3xl md:text-4xl uppercase tracking-widest leading-tight">Kahlke</p>
+        </div>
+      </div>
+
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
+          style="text-shadow: 0 2px 16px rgba(35,64,142,0.5);">
+        Ihre Zahngesundheit in besten Händen      </h1>
+      <p class="text-lg md:text-xl text-white/90 font-light mb-10 leading-relaxed"
+         style="text-shadow: 0 1px 6px rgba(0,0,0,0.3);">
+        Zahnarztpraxis Dr. Sven Kahlke in Bielefeld      </p>
+      <div class="flex flex-wrap gap-4 items-center">
+        <a href="index.html#contact-section"
+           class="inline-flex items-center gap-2 bg-dental-red hover:bg-red-700 text-white font-bold text-lg px-8 py-4 rounded-full transition-all duration-200 shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+          <i class="fa-solid fa-calendar-check"></i>
+          TERMIN VEREINBAREN        </a>
+        <a href="tel:052115943"
+           class="inline-flex items-center gap-3 text-white font-semibold text-lg hover:text-dental-red transition-colors"
+           style="text-shadow: 0 1px 4px rgba(0,0,0,0.3);">
+          <i class="fa-solid fa-phone"></i>
+          0521 - 1 59 43        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll arrow -->
+  <a href="index.html#content"
+     class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-dental-blue/70 hover:text-dental-blue transition-colors animate-bounce">
+    <i class="fa-solid fa-chevron-down text-2xl"></i>
+  </a>
+</section>
+<!-- /Hero Section -->
+
+<!-- Welcome Section -->
+<section id="content" class="py-20 md:py-28 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+      <!-- Main text -->
+      <div class="lg:col-span-2">
+                  <p class="text-xl md:text-2xl text-dental-blue font-light leading-relaxed mb-6">
+            Herzlich Willkommen in der Zahnarztpraxis Dr. Sven Kahlke in Bielefeld.          </p>
+                <div class="prose prose-lg text-gray-600 leading-relaxed">
+          <p>In unserer modernen Zahnarztpraxis in Bielefeld stehen Ihre Zahngesundheit und Ihr Wohlbefinden im Mittelpunkt. Unser erfahrenes Team behandelt Sie einfühlsam und kompetent – von der Routineuntersuchung bis zur spezialisierten Versorgung.</p>
+<p>Wir bieten Ihnen das gesamte Spektrum moderner Zahnmedizin: von der professionellen Zahnreinigung über ästhetische Behandlungen bis hin zu Implantaten und Zahnersatz.</p>
+<p>Vereinbaren Sie noch heute einen Termin – wir freuen uns auf Sie!</p>        </div>
+      </div>
+      <!-- Contact card -->
+      <div class="hidden lg:block">
+        <div class="bg-slate-50 rounded-2xl p-8 border-l-4 border-dental-red">
+          <i class="fa-solid fa-phone-volume text-4xl text-dental-blue mb-4 block"></i>
+          <p class="text-dental-blue font-bold text-base mb-2">Jetzt Termin vereinbaren</p>
+                    <a href="tel:052115943"
+             class="text-dental-red font-bold text-2xl block mb-3 hover:text-red-700 transition-colors">
+            0521 - 1 59 43          </a>
+          <p class="text-gray-400 text-sm">Mo – Fr: 8:00 – 18:00 Uhr</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /Welcome Section -->
+<!-- Aktuelles Section -->
+
+<section id="aktuelles" class="py-20 md:py-28 bg-slate-50">
+  <div class="container mx-auto px-4">
+
+    <div class="mb-12">
+      <p class="text-dental-red font-semibold text-xs tracking-widest uppercase mb-2">Neuigkeiten</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-dental-blue">
+        AKTUELLES      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- News cards -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col relative">
+        <span class="absolute top-4 right-4 bg-dental-red text-white text-xs font-bold px-3 py-1 rounded-full z-10">NEU</span>
+
+                <div class="overflow-hidden h-48">
+          <img src="media/pages/home/41c475b006-1777541985/details_11-1140x760-600x400-crop.jpg"
+               alt="Neue Termine für Prophylaxe verfügbar"
+               class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+               loading="lazy">
+        </div>
+        
+        <div class="p-6 flex flex-col flex-1">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-dental-blue bg-blue-50 px-3 py-1 rounded-full mb-3 w-fit">
+            <i class="fa-regular fa-calendar"></i>
+            01.04.2026          </span>
+                    <h3 class="font-bold text-dental-blue text-lg leading-snug mb-3 line-clamp-2">
+            Neue Termine für Prophylaxe verfügbar          </h3>
+                    <p class="text-gray-500 text-sm leading-relaxed flex-1">Jetzt freie Termine für Ihre professionelle Zahnreinigung sichern – für ein strahlendes Lächeln und gesunde Zähne.</p>
+                            </div>
+      </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col relative">
+        <span class="absolute top-4 right-4 bg-dental-red text-white text-xs font-bold px-3 py-1 rounded-full z-10">NEU</span>
+
+                <div class="overflow-hidden h-48">
+          <img src="media/pages/home/df171ebfe9-1777549222/tafel_01-600x400-crop.jpg"
+               alt="Online-Anamnese jetzt verfügbar"
+               class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+               loading="lazy">
+        </div>
+        
+        <div class="p-6 flex flex-col flex-1">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-dental-blue bg-blue-50 px-3 py-1 rounded-full mb-3 w-fit">
+            <i class="fa-regular fa-calendar"></i>
+            01.03.2026          </span>
+                    <h3 class="font-bold text-dental-blue text-lg leading-snug mb-3 line-clamp-2">
+            Online-Anamnese jetzt verfügbar          </h3>
+                    <p class="text-gray-500 text-sm leading-relaxed flex-1">Füllen Sie Ihren Anamnesebogen bequem von zu Hause aus – spart Zeit und minimiert Wartezeiten in der Praxis.</p>
+                            </div>
+      </div>
+      
+      <!-- Job cards -->
+      
+    </div>
+  </div>
+</section>
+<!-- /Aktuelles -->
+  
+
+<!-- Fitness-Kurse Section -->
+<!-- /Fitness -->
+
+<!-- Services Section -->
+<section class="py-20 md:py-28 bg-slate-50" id="services-section">
+  <div class="container mx-auto px-4">
+
+    <div class="mb-12">
+      <p class="text-dental-red font-semibold text-xs tracking-widest uppercase mb-2">Was wir für Sie tun</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-dental-blue">Unsere Leistungen</h2>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100"
+         x-data="{ active: null }">
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 1 ? null : 1"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Zahnersatz                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 1 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 1"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/153f3c9985-1777541985/details_08c-1140x760-1200x.jpg"
+                     alt="Zahnersatz"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>In unserer Zahnarztpraxis bieten wir Ihnen umfangreiche Möglichkeiten für ästhetischen und funktionsfähigen Zahnersatz. Wenn ein Zahn fehlt oder beschädigt ist, gibt es verschiedene Varianten zur Korrektur – von der Krone über Brücken bis hin zu herausnehmbaren Prothesen.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 2 ? null : 2"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Professionelle Zahnreinigung (Prophylaxe)                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 2 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 2"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/adbab69daa-1777541985/details_01-1140x760-1200x.jpg"
+                     alt="Professionelle Zahnreinigung (Prophylaxe)"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Regelmäßige professionelle Zahnreinigung ist der wichtigste Beitrag zur Vorbeugung von Karies und Parodontitis. Unser Prophylaxe-Team entfernt Beläge und Zahnstein gründlich und schonend – für schöne, gesunde Zähne und ein strahlendes Lächeln.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 3 ? null : 3"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Implantologie                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 3 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 3"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/9630042587-1777541985/details_03-1140x760-1200x.jpg"
+                     alt="Implantologie"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Zahnimplantate sind künstliche Zahnwurzeln, die in den Kieferknochen eingeschraubt werden und als Träger für Zahnkronen oder Brücken dienen. Sie sind die modernste und komfortabelste Lösung für dauerhaft fehlende Zähne.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 4 ? null : 4"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Parodontologie                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 4 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 4"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/2c411bcd6d-1777541985/details_09-1200x.jpg"
+                     alt="Parodontologie"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Die Parodontologie befasst sich mit dem Zahnhalteapparat, also Zahnfleisch und Kieferknochen. Wir bieten Prophylaxe und Behandlung von Parodontitis (Zahnfleischentzündung) – für langfristig gesundes Zahnfleisch.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 5 ? null : 5"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Kieferorthopädie                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 5 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 5"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/620b0bcc6e-1777541985/details_05-1200x.jpg"
+                     alt="Kieferorthopädie"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Wir korrigieren Fehlstellungen der Zähne und des Kiefers – sowohl bei Kindern und Jugendlichen als auch bei Erwachsenen. Moderne Behandlungsmethoden sorgen für ein harmonisches und ästhetisches Ergebnis.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 6 ? null : 6"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Bleaching (Zahnaufhellung)                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 6 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 6"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/b4298d5d49-1777541985/details_06-1140x760-1200x.jpg"
+                     alt="Bleaching (Zahnaufhellung)"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Mit unserem professionellen Bleaching-Verfahren erzielen wir eine natürliche, leuchtend weiße Zahnfarbe. Sicher, schonend und effektiv – für ein selbstbewusstes Lächeln.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 7 ? null : 7"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Kinderzahnarzt                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 7 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 7"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/edb55a80eb-1777541985/details_04-1140x760-1200x.jpg"
+                     alt="Kinderzahnarzt"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Wir legen großen Wert auf eine kindgerechte, angstfreie Atmosphäre. Von der ersten Untersuchung über Versiegelungen bis zur Prophylaxe – wir begleiten Ihr Kind auf dem Weg zu gesunden Zähnen.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 8 ? null : 8"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Wurzelbehandlung (Endodontie)                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 8 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 8"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/564c9da607-1777541985/details_08a-1140x760-1200x.jpg"
+                     alt="Wurzelbehandlung (Endodontie)"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Bei tief entzündeten oder abgestorbenen Zähnen ermöglicht eine professionelle Wurzelbehandlung den Zahnerhalt. Wir arbeiten mit modernsten Techniken für ein möglichst schmerzfreies und sicheres Ergebnis.</p>              </div>
+            </div>
+                  </div>
+              <div class="border-b border-gray-100">
+                      <button @click="active = active === 9 ? null : 9"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Füllungstherapie                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 9 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 9"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                              <img src="media/pages/home/41c475b006-1777541985/details_11-1140x760-1200x.jpg"
+                     alt="Füllungstherapie"
+                     class="service-image mb-5"
+                     loading="lazy">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Wir entfernen Karies gründlich und versorgen den Zahn mit hochwertigen, zahnfarbenen Kunststofffüllungen – unsichtbar und langlebig.</p>              </div>
+            </div>
+                  </div>
+              <div class="">
+                      <button @click="active = active === 10 ? null : 10"
+                    class="w-full flex items-center justify-between px-8 py-5 text-left hover:bg-slate-50 transition-colors group">
+              <span class="flex items-center gap-3">
+                                  <span class="w-2 h-2 rounded-full bg-dental-red flex-shrink-0"></span>
+                                <span class="font-semibold text-dental-blue text-base group-hover:text-dental-red transition-colors">
+                  Inlays                </span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-dental-red text-sm transition-transform flex-shrink-0 ml-4"
+                 :class="active === 10 ? 'rotate-180' : ''"></i>
+            </button>
+            <div x-show="active === 10"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 -translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 class="px-8 pb-6"
+                 style="display:none;">
+                            <div class="text-gray-600 leading-relaxed max-w-2xl">
+                <p>Inlays sind maßgefertigte Einlagefüllungen aus Keramik oder Gold. Sie sind besonders haltbar und ästhetisch – ideal für größere Defekte im Seitenzahnbereich.</p>              </div>
+            </div>
+                  </div>
+          </div>
+
+  </div>
+</section>
+<!-- /Services Section -->
+
+<!-- Team Section -->
+<section id="team-section" class="py-20 md:py-28 bg-white">
+  <div class="container mx-auto px-4">
+
+    <div class="mb-12">
+      <p class="text-dental-red font-semibold text-xs tracking-widest uppercase mb-2">Unsere Experten</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-dental-blue">Ihr Team</h2>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-6 md:gap-10">
+              <!-- Team Card -->
+<div class="team-card group w-64 md:w-72 flex-shrink-0">
+  <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100 h-full">
+    <div class="overflow-hidden bg-slate-100" style="aspect-ratio: 4/5;">
+              <img class="team-image w-full h-full object-cover object-center"
+             src="media/pages/home/team/165076f232-1777541963/kahlke-400x.jpg"
+             alt="Dr. Sven Kahlke"
+             loading="lazy">
+          </div>
+    <div class="p-5 border-t-2 border-dental-red">
+      <h6 class="font-bold text-dental-blue text-sm tracking-wide mb-1">
+        Dr. Sven Kahlke      </h6>
+              <p class="text-gray-400 text-xs leading-relaxed">
+          Zahnarzt und<br> Praxisinhaber        </p>
+          </div>
+  </div>
+</div>
+<!-- /Team Card -->
+              <!-- Team Card -->
+<div class="team-card group w-64 md:w-72 flex-shrink-0">
+  <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100 h-full">
+    <div class="overflow-hidden bg-slate-100" style="aspect-ratio: 4/5;">
+              <img class="team-image w-full h-full object-cover object-center"
+             src="media/pages/home/team/90a5bc7309-1777541963/sommer-400x.jpg"
+             alt="ZÄ Nora Sommer"
+             loading="lazy">
+          </div>
+    <div class="p-5 border-t-2 border-dental-red">
+      <h6 class="font-bold text-dental-blue text-sm tracking-wide mb-1">
+        ZÄ Nora Sommer      </h6>
+              <p class="text-gray-400 text-xs leading-relaxed">
+          Zahnärztin        </p>
+          </div>
+  </div>
+</div>
+<!-- /Team Card -->
+          </div>
+
+  </div>
+</section>
+
+
+<!-- Galerie Section -->
+
+<section id="gallery" class="py-20 md:py-28 bg-slate-50">
+  <div class="container mx-auto px-4">
+
+    <div class="mb-12">
+      <p class="text-dental-red font-semibold text-xs tracking-widest uppercase mb-2">Eindrücke</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-dental-blue">Bildergalerie</h2>
+    </div>
+
+    <!-- Masonry via CSS columns -->
+    <div style="columns: 2; column-gap: 1rem;"
+         class="sm:columns-3 lg:columns-4">
+            <a href="media/pages/home/11940970ea-1777549222/Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1.jpg">
+        <img src="media/pages/home/11940970ea-1777549222/zahnarzt_praxis_bielefeld_behandlungsraum_1-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/153f3c9985-1777541985/Details_08C-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_08C-1140x760.jpg">
+        <img src="media/pages/home/153f3c9985-1777541985/details_08c-1140x760-800x.jpg"
+             alt="Details_08C-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/2c411bcd6d-1777541985/Details_09.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_09.jpg">
+        <img src="media/pages/home/2c411bcd6d-1777541985/details_09-800x.jpg"
+             alt="Details_09.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/3061c68e00-1777549222/Zahnarzt_Praxis_Bielefeld_Empfang.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Empfang.jpg">
+        <img src="media/pages/home/3061c68e00-1777549222/zahnarzt_praxis_bielefeld_empfang-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Empfang.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/41c475b006-1777541985/Details_11-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_11-1140x760.jpg">
+        <img src="media/pages/home/41c475b006-1777541985/details_11-1140x760-800x.jpg"
+             alt="Details_11-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/564c9da607-1777541985/Details_08A-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_08A-1140x760.jpg">
+        <img src="media/pages/home/564c9da607-1777541985/details_08a-1140x760-800x.jpg"
+             alt="Details_08A-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/620b0bcc6e-1777541985/Details_05.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_05.jpg">
+        <img src="media/pages/home/620b0bcc6e-1777541985/details_05-800x.jpg"
+             alt="Details_05.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/7a2e64bb9b-1777549222/Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1a.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1a.jpg">
+        <img src="media/pages/home/7a2e64bb9b-1777549222/zahnarzt_praxis_bielefeld_behandlungsraum_1a-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_1a.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/8e880ee6b3-1777549222/Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2.jpg">
+        <img src="media/pages/home/8e880ee6b3-1777549222/zahnarzt_praxis_bielefeld_behandlungsraum_2-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/8f8094feb3-1777549222/Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2a.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2a.jpg">
+        <img src="media/pages/home/8f8094feb3-1777549222/zahnarzt_praxis_bielefeld_behandlungsraum_2a-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Behandlungsraum_2a.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/9630042587-1777541985/Details_03-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_03-1140x760.jpg">
+        <img src="media/pages/home/9630042587-1777541985/details_03-1140x760-800x.jpg"
+             alt="Details_03-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/adbab69daa-1777541985/Details_01-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_01-1140x760.jpg">
+        <img src="media/pages/home/adbab69daa-1777541985/details_01-1140x760-800x.jpg"
+             alt="Details_01-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/b4298d5d49-1777541985/Details_06-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_06-1140x760.jpg">
+        <img src="media/pages/home/b4298d5d49-1777541985/details_06-1140x760-800x.jpg"
+             alt="Details_06-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/baf82d14d7-1777549222/Zahnarzt_Praxis_Bielefeld_Wartezimmer.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Wartezimmer.jpg">
+        <img src="media/pages/home/baf82d14d7-1777549222/zahnarzt_praxis_bielefeld_wartezimmer-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Wartezimmer.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/d650215d99-1777549222/Slider_Startseite_2.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Slider_Startseite_2.jpg">
+        <img src="media/pages/home/d650215d99-1777549222/slider_startseite_2-800x.jpg"
+             alt="Slider_Startseite_2.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/df171ebfe9-1777549222/Tafel_01.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Tafel_01.jpg">
+        <img src="media/pages/home/df171ebfe9-1777549222/tafel_01-800x.jpg"
+             alt="Tafel_01.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/e924ddfa5b-1777549222/Zahnarzt_Praxis_Bielefeld_Silhouette-1.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Praxis_Bielefeld_Silhouette-1.jpg">
+        <img src="media/pages/home/e924ddfa5b-1777549222/zahnarzt_praxis_bielefeld_silhouette-1-800x.jpg"
+             alt="Zahnarzt_Praxis_Bielefeld_Silhouette-1.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/edb55a80eb-1777541985/Details_04-1140x760.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Details_04-1140x760.jpg">
+        <img src="media/pages/home/edb55a80eb-1777541985/details_04-1140x760-800x.jpg"
+             alt="Details_04-1140x760.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+            <a href="media/pages/home/f5e2292af1-1777549222/Zahnarzt_Bielefeld_Flur_Dekoration_Silhouette_Bielefeld.jpg"
+         class="glightbox group block mb-4 overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-shadow break-inside-avoid"
+         data-gallery="praxis"
+         data-description="Zahnarzt_Bielefeld_Flur_Dekoration_Silhouette_Bielefeld.jpg">
+        <img src="media/pages/home/f5e2292af1-1777549222/zahnarzt_bielefeld_flur_dekoration_silhouette_bielefeld-800x.jpg"
+             alt="Zahnarzt_Bielefeld_Flur_Dekoration_Silhouette_Bielefeld.jpg"
+             class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+             loading="lazy">
+      </a>
+          </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  GLightbox({
+    selector: '.glightbox',
+    touchNavigation: true,
+    loop: true,
+    autoplayVideos: false,
+  });
+});
+</script>
+
+<!-- /Galerie -->
+
+
+<!-- Kontakt & Anfahrt Section -->
+<section id="contact-section" class="py-20 md:py-28 bg-white">
+  <div class="container mx-auto px-4">
+
+    <div class="mb-12">
+      <p class="text-dental-red font-semibold text-xs tracking-widest uppercase mb-2">So finden Sie uns</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-dental-blue">Kontakt & Anfahrt</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+
+      <!-- Left: Map + address -->
+      <div class="lg:col-span-1 space-y-6">
+                  <div class="overflow-hidden rounded-2xl shadow-md">
+            <img src="media/pages/home/83821614d1-1777549222/gebaude.jpg" alt="Anfahrt Zahnarztpraxis Kahlke"
+                 class="w-full h-auto hover:scale-105 transition-transform duration-500">
+          </div>
+        
+                <div class="text-center">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Zahnarztpraxis+Dr.+Sven+Kahlke+Deckertstr.+53+33617+Bielefeld"
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 text-dental-blue hover:text-dental-red font-semibold text-sm transition-colors">
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            Route in Google Maps planen
+          </a>
+        </div>
+
+                <div class="flex items-start gap-3 text-sm text-gray-700">
+          <i class="fa-solid fa-location-dot text-dental-blue mt-1"></i>
+          <span>Zahnarztpraxis Dr. Sven Kahlke<br />
+Deckertstr. 53<br />
+33617 Bielefeld</span>
+        </div>
+        
+                <div class="flex items-center gap-3">
+          <i class="fa-solid fa-phone text-dental-red"></i>
+          <a href="tel:052115943"
+             class="text-xl font-bold text-dental-blue hover:text-dental-red transition-colors">
+            0521 - 1 59 43          </a>
+        </div>
+              </div>
+
+      <!-- Right: Contact form (spans 2 cols) -->
+      <div class="lg:col-span-2">
+        <h3 class="text-2xl font-bold text-dental-blue mb-6">Schreiben Sie uns</h3>
+
+        
+          
+          <form method="post" action="index.html#contact-section" novalidate class="space-y-5">
+            <input type="hidden" name="contact-form" value="1">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Name -->
+              <div>
+                <label class="block text-sm font-semibold text-dental-blue mb-1" for="cf-name">Name *</label>
+                <input type="text" id="cf-name" name="name" value=""
+                       autocomplete="name" required
+                       class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-dental-blue/40 focus:border-dental-blue transition">
+                              </div>
+
+              <!-- E-Mail -->
+              <div>
+                <label class="block text-sm font-semibold text-dental-blue mb-1" for="cf-email">E-Mail *</label>
+                <input type="email" id="cf-email" name="email" value=""
+                       autocomplete="email" required
+                       class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-dental-blue/40 focus:border-dental-blue transition">
+                              </div>
+            </div>
+
+            <!-- Telefon -->
+            <div>
+              <label class="block text-sm font-semibold text-dental-blue mb-1" for="cf-phone">Telefon <span class="font-normal text-gray-400">(optional)</span></label>
+              <input type="tel" id="cf-phone" name="phone" value=""
+                     autocomplete="tel"
+                     class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-dental-blue/40 focus:border-dental-blue transition">
+            </div>
+
+            <!-- Nachricht -->
+            <div>
+              <label class="block text-sm font-semibold text-dental-blue mb-1" for="cf-message">Nachricht *</label>
+              <textarea id="cf-message" name="message" rows="5" required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-dental-blue/40 focus:border-dental-blue transition resize-none"></textarea>
+                          </div>
+
+            <!-- Datenschutz -->
+            <div>
+              <label class="flex items-start gap-3 cursor-pointer text-sm text-gray-600">
+                <input type="checkbox" name="privacy" value="1"
+                       class="mt-0.5 w-4 h-4 accent-dental-blue flex-shrink-0">
+                <span>Ich habe die <a href="datenschutz.html" class="text-dental-blue underline hover:text-dental-red">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. *</span>
+              </label>
+                          </div>
+
+            <div class="flex items-center justify-between flex-wrap gap-4 pt-2">
+              <p class="text-xs text-gray-400">* Pflichtfelder</p>
+              <button type="submit"
+                      class="inline-flex items-center gap-2 bg-dental-red hover:bg-red-800 text-white font-bold px-8 py-4 rounded-full transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                <i class="fa-solid fa-paper-plane"></i>
+                Nachricht senden
+              </button>
+            </div>
+          </form>
+
+              </div>
+
+    </div>
+  </div>
+</section>
+<!-- /Kontakt -->
+
+
+
+<!-- Footer -->
+<footer id="footer" class="bg-dental-blue text-white pt-20 pb-8">
+  <div class="container mx-auto px-4">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+
+      <!-- Über uns -->
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-white/60 mb-5">Über uns</h3>
+        <p class="text-white/75 text-sm leading-relaxed mb-6">
+                      <p>Zahnarztpraxis Dr. Sven Kahlke – Ihre erfahrene Zahnarztpraxis in Bielefeld. Wir bieten Ihnen moderne Zahnmedizin in angenehmer Atmosphäre.</p>                  </p>
+        <img src="assets/img/Bilder%20drkahlke/logo_kahlke.png"
+             alt="Zahnarztpraxis Logo"
+             class="h-10 w-auto mt-6">
+      </div>
+
+      <!-- Kontakt -->
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-white/60 mb-5">Kontakt</h3>
+        <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+            <i class="fa-solid fa-location-dot text-white/50 mt-1 w-4 text-center flex-shrink-0"></i>
+            <span class="text-white/80 text-sm leading-relaxed">Zahnarztpraxis Dr. Sven Kahlke<br />
+Deckertstr. 53<br />
+33617 Bielefeld</span>
+          </li>
+                              <li class="flex items-center gap-3">
+            <i class="fa-solid fa-phone text-white/50 w-4 text-center flex-shrink-0"></i>
+            <a href="tel:052115943" class="text-white font-semibold hover:text-dental-red transition-colors">
+              0521 - 1 59 43            </a>
+          </li>
+                              <li class="flex items-center gap-3">
+            <i class="fa-solid fa-envelope text-white/50 w-4 text-center flex-shrink-0"></i>
+            <a href="mailto:info@zahnarztpraxis-bielefeld.de"
+               class="text-white/80 text-sm hover:text-white transition-colors">
+              info@zahnarztpraxis-bielefeld.de            </a>
+          </li>
+                  </ul>
+      </div>
+
+      <!-- Öffnungszeiten + Links -->
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-white/60 mb-5">Öffnungszeiten</h3>
+                <ul class="space-y-2 text-sm text-white/75 mb-8">
+                    <li class="pb-2 border-b border-white/10 last:border-0">Mo - Do: 08:00 - 18:00 Uhr</li>
+                    <li class="pb-2 border-b border-white/10 last:border-0">Fr: 08:00 - 15:00 Uhr</li>
+                    <li class="pb-2 border-b border-white/10 last:border-0">Sowie nach Vereinbarung</li>
+                  </ul>
+        
+        <a href="index.html#contact-section"
+           class="inline-flex items-center gap-2 bg-dental-red hover:bg-red-600 text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-colors">
+          <i class="fa-solid fa-calendar-check"></i> Termin vereinbaren
+        </a>
+      </div>
+    </div>
+
+    <div class="border-t border-white/15 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-white/40 text-xs text-center md:text-left">
+        © 2026 Zahnarztpraxis Dr. Sven Kahlke. Alle Rechte vorbehalten.      </p>
+      <div class="flex items-center gap-4">
+        <a href="impressum.html" class="inline-flex items-center gap-1.5 text-white/60 hover:text-white text-xs font-medium transition-colors">
+          <i class="fa-regular fa-file-lines"></i> Impressum
+        </a>
+        <a href="datenschutz.html" class="inline-flex items-center gap-1.5 text-white/60 hover:text-white text-xs font-medium transition-colors">
+          <i class="fa-solid fa-lock"></i> Datenschutz
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        id="backToTop"
+        class="back-to-top"
+        aria-label="Nach oben">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script>
+// Back to top visibility
+window.addEventListener('scroll', () => {
+  const btn = document.getElementById('backToTop');
+  if (btn) {
+    btn.classList.toggle('show', window.scrollY > 400);
+  }
+});
+</script>
+
+</body>
+</html>
